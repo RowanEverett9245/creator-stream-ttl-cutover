@@ -1,0 +1,19 @@
+# creator-stream-ttl-cutover
+
+> A Python DNS cutover rehearsal with processing readiness checks and saved CNAME rollback.
+
+## What this repository proves
+
+User outcome: Rehearse a streaming hostname move with cache timing, asset readiness, and record restoration.
+Use case: media-dns-cutover
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc"`
+
+Infrai capabilities used: dns.domain.get, dns.record.list, dns.record.upsert
+Runnable entry points: see README.md
+Verification sources: `test_media_cutover.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
